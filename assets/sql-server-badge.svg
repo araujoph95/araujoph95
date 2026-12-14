@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="28" role="img" aria-label="SQL SERVER">
+  <rect width="134" height="28" fill="#000000" />
+  
+  <g transform="translate(12, 5)" fill="#ffffff">
+    <ellipse cx="7" cy="3" rx="6" ry="2.2" />
+    <path d="M1 3v3.5c0 1.2 2.7 2.2 6 2.2s6-1 6-2.2V3c0 1.2-2.7 2.2-6 2.2S1 4.2 1 3z" />
+    <path d="M1 8.2v3.5c0 1.2 2.7 2.2 6 2.2s6-1 6-2.2V8.2c0 1.2-2.7 2.2-6 2.2s-6-1-6-2.2z" />
+    <path d="M1 13.4v2.4C1 17 3.7 18 7 18s6-1 6-2.2v-2.4c0 1.2-2.7 2.2-6 2.2s-6-1-6-2.2z" />
+  </g>
+  <text x="80" y="17.5" fill="#ffffff" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" font-weight="bold" text-anchor="middle" letter-spacing="1.5">SQL SERVER</text>
+</svg>
