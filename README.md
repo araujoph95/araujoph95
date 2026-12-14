@@ -10,6 +10,8 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white)
+![SQL Server](./assets/sql-server-badge.svg)
+![MongoDB](./assets/mongodb-badge.svg)
 
 ---
 
