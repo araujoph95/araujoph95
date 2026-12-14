@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="28" role="img" aria-label="MONGODB">
+  <rect width="124" height="28" fill="#000000" />
+  
+  <g transform="translate(13, 4)" fill="#ffffff">
+    <path d="M6.5 1C4.1 4.1 2.5 6.8 2.5 10.3c0 3.2 1.8 5.6 3.7 6.8l.3 2.9h.7l.3-2.9c1.9-1.2 3.7-3.6 3.7-6.8C11.2 6.8 9.6 4.1 6.5 1zm.3 14.9V5.4c.1 0 .2.2.2.4v10.1h-.2z" />
+  </g>
+  <text x="74" y="17.5" fill="#ffffff" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" font-weight="bold" text-anchor="middle" letter-spacing="1.5">MONGODB</text>
+</svg>
